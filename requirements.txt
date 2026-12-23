@@ -1,0 +1,7 @@
+segmentation-models-pytorch==0.6.0
+rasterio==1.5.2
+geopandas==1.2.1
+albumentations==2.0.8
+numpy==2.5.5
+pillow==13.0.0
+shapely==2.2.0

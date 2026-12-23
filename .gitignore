@@ -1,0 +1,13 @@
+.venv/
+data/
+runs/
+__pycache__/
+*.pt
+*.tif
+*.gpkg
+*.zip
+*.jpg
+inspect_tiles.py
+check_env.py
+pipeline.py
+make_samples.py
