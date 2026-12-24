@@ -1,6 +1,7 @@
 .venv/
 data/
 runs/
+runs_b4/
 __pycache__/
 *.pt
 *.tif

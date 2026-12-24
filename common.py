@@ -1,4 +1,5 @@
 """Shared dataset, model and metric code."""
+import os
 from pathlib import Path
 
 import albumentations as A
@@ -11,7 +12,9 @@ from torch.utils.data import Dataset
 
 ROOT = Path(r"D:\geoai")
 DATA = ROOT / "data" / "whu"
-RUNS = ROOT / "runs"
+RUNS = ROOT / os.environ.get("GEOAI_RUN", "runs")
+ENCODER = os.environ.get("GEOAI_ENCODER", "resnet34")
+STRONG_AUG = os.environ.get("GEOAI_AUG") == "strong"
 
 
 def find_split(split):
@@ -44,6 +47,9 @@ class Buildings(Dataset):
         if augment:
             tf += [A.HorizontalFlip(p=0.5), A.VerticalFlip(p=0.5), A.RandomRotate90(p=0.5),
                    A.RandomBrightnessContrast(p=0.4), A.HueSaturationValue(p=0.3)]
+        if augment and STRONG_AUG:
+            tf += [A.Affine(scale=(0.7, 1.4), rotate=(-20, 20), p=0.5),
+                   A.RandomGamma(p=0.3), A.GaussianBlur(p=0.15), A.GaussNoise(p=0.15)]
         tf += [A.Normalize(), ToTensorV2()]
         self.tf = A.Compose(tf)
 
@@ -59,7 +65,7 @@ class Buildings(Dataset):
 
 
 def build_model(pretrained=True):
-    return smp.Unet("resnet34", encoder_weights="imagenet" if pretrained else None, classes=1)
+    return smp.Unet(ENCODER, encoder_weights="imagenet" if pretrained else None, classes=1)
 
 
 class Metrics:
