@@ -1,24 +1,29 @@
 # Building Footprint Segmentation from Aerial Imagery (U-Net)
 
-This project trains a U-Net with a ResNet34 encoder to extract building footprints from 0.3 m aerial imagery, and exports the results as GeoTIFF and GeoPackage layers.
+This project trains a U-Net to extract building footprints from 0.3 m aerial imagery, and exports the results as GeoTIFF and GeoPackage layers. It compares a ResNet34 baseline with an EfficientNet-B4 model trained with stronger augmentation.
 
 ## Results
 
 Pixel-level metrics for the building class on the held-out WHU test split (2,416 tiles, threshold 0.5):
 
-| IoU | F1 | Precision | Recall |
-|---|---|---|---|
-| 0.884 | 0.938 | 0.936 | 0.941 |
+| Model | IoU | F1 | Precision | Recall |
+|---|---|---|---|---|
+| ResNet34 (baseline) | 0.884 | 0.938 | 0.936 | 0.941 |
+| ResNet34 + TTA | 0.890 | 0.942 | 0.941 | 0.943 |
+| EfficientNet-B4 | 0.899 | 0.947 | 0.949 | 0.945 |
+| EfficientNet-B4 + TTA | 0.903 | 0.949 | 0.954 | 0.944 |
 
-The best validation IoU was 0.912 (1,036 tiles). The checkpoint was selected on validation data only.
+TTA (test-time augmentation) averages the predictions over 8 flips and rotations of each tile. Checkpoints and thresholds were selected on validation data only (1,036 tiles). The encoder and the augmentation were changed together, so their separate effects were not measured.
 
 ## Method
 
 - Data: 4,736 training tiles of 512 x 512 pixels
-- Encoder: ResNet34 pretrained on ImageNet
+- Encoders: ResNet34 and EfficientNet-B4, pretrained on ImageNet
 - Loss: binary cross-entropy plus Dice
-- Optimiser: AdamW with a one-cycle schedule, 30 epochs, batch size 16, mixed precision
-- Hardware: NVIDIA RTX 4070 Laptop GPU (8 GB), about 1.8 minutes per epoch after the first
+- Optimiser: AdamW with a one-cycle schedule and mixed precision
+- Baseline: 30 epochs
+- EfficientNet-B4: 40 epochs, batch size 8, with added scaling, rotation, gamma, blur and noise augmentation
+- Hardware: NVIDIA RTX 4070 Laptop GPU (8 GB)
 
 ## Usage
 
@@ -27,12 +32,27 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
 pip install -r requirements.txt
+```
+
+Baseline:
+
+```
 python train.py --batch 16
 python evaluate.py
+python improve.py
+```
+
+EfficientNet-B4 (PowerShell):
+
+```
+$env:GEOAI_RUN="runs_b4"; $env:GEOAI_ENCODER="efficientnet-b4"; $env:GEOAI_AUG="strong"
+python train.py --epochs 40 --batch 8
+python evaluate.py
+python improve.py
 python predict.py path\to\image.tif
 ```
 
-Paths are set in `common.py` (default root: `D:\geoai`). `predict.py` expects an 8-bit RGB image at a resolution close to 0.3 m.
+`predict.py` uses the model selected by these variables, without TTA. It expects an 8-bit RGB image at a resolution close to 0.3 m. Paths are set in `common.py` (default root: `D:\geoai`).
 
 ## Data
 
@@ -40,7 +60,7 @@ The data are not included in this repository. Download the cropped aerial tiles 
 
 ## Limitations
 
-The model was trained and tested on imagery from a single city (Christchurch, New Zealand). Its accuracy elsewhere has not been measured and is likely to be lower.
+The models were trained and tested on imagery from a single city (Christchurch, New Zealand). Their accuracy elsewhere has not been measured and is likely to be lower.
 
 ## Citation
 
