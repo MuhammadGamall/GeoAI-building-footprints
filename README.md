@@ -54,6 +54,14 @@ python predict.py path\to\image.tif
 
 `predict.py` uses the model selected by these variables, without TTA. It expects an 8-bit RGB image at a resolution close to 0.3 m. Paths are set in `common.py` (default root: `D:\geoai`).
 
+## Comparing outputs against a reference
+
+`compare.py` scores building polygons from one or more models against hand-drawn reference polygons, inside an area of interest where the reference is complete. It reports area IoU and F1, building-level precision, recall and F1 (one-to-one matching at IoU 0.5 or above), and saves the missed and false buildings as GeoPackage layers.
+
+```
+python compare.py --reference ref.gpkg --aoi aoi.gpkg --pred model_a=a.gpkg --pred model_b=b.gpkg --out report
+```
+
 ## Data
 
 The data are not included in this repository. Download the cropped aerial tiles from the [WHU Building Dataset page](https://gpcv.whu.edu.cn/data/building_dataset.html). The page states no licence, so please check the terms before any reuse.
