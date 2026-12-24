@@ -1,6 +1,6 @@
 # Building Footprint Segmentation from Aerial Imagery (U-Net)
 
-This project trains a U-Net to extract building footprints from 0.3 m aerial imagery, and exports the results as GeoTIFF and GeoPackage layers. It compares a ResNet34 baseline with an EfficientNet-B4 model trained with stronger augmentation.
+This project trains a U-Net to extract building footprints from 0.3 m aerial imagery, and exports the results as GeoTIFF and GeoPackage layers. It also detects building changes between two survey dates. It compares a ResNet34 baseline with an EfficientNet-B4 model trained with stronger augmentation.
 
 ## Results
 
@@ -61,6 +61,34 @@ python predict.py path\to\image.tif
 ```
 python compare.py --reference ref.gpkg --aoi aoi.gpkg --pred model_a=a.gpkg --pred model_b=b.gpkg --out report
 ```
+
+## Change detection (2012 to 2016)
+
+The second task finds building changes between two aerial surveys of the same area (WHU building change detection data, resampled to 0.3 m). Two approaches were compared:
+
+- **Post-classification:** an EfficientNet-B4 footprint model, trained on the training area only, runs on each date and the two results are compared.
+- **Change model:** a ResNet34 U-Net that takes both images as one six-channel input.
+
+Pixel-level metrics for the change class on a geographically separate test area:
+
+| Method | IoU | F1 | Precision | Recall |
+|---|---|---|---|---|
+| Post-classification | 0.742 | 0.852 | 0.792 | 0.921 |
+| Change model | 0.713 | 0.833 | 0.878 | 0.792 |
+
+Post-classification scored higher overall and found more of the changes. The change model raised fewer false alarms. Each model was trained once and the encoders differ, so this is not a general ranking of the two approaches. Thresholds and minimum region sizes were chosen on a validation strip of the training area.
+
+Changes are exported as GeoPackage polygons with their area. The labels (new, removed, modified) come from the footprint masks and their accuracy was not measured. Post-classification gives only new and removed.
+
+```
+python change.py prepare
+python change.py train
+python change.py evaluate
+python footprint_cd.py
+python export_post.py
+```
+
+`change.py evaluate` also needs the EfficientNet-B4 checkpoint from the first task. The change data are available from the same WHU page given under Data.
 
 ## Data
 
