@@ -62,8 +62,9 @@
       <li>Annual cloud-masked median of the least-cloudy Sentinel-2 L2A date of each month (10 m), processing-baseline harmonised.</li>
       <li>U-Net (ResNet-34) on 6 bands + 4 indices, trained on Esri 10 m land cover 2019-2021, validated on 2022,
         tested on 2023 over held-out 2.56 km blocks. Scores are agreement with Esri, not field truth.</li>
-      <li>New development: open land in 2019-2020 that became built and stayed built. Earthworks: robust
-        year-to-year spectral change on non-vegetated land (MAD threshold), patches &ge; 0.5 ha.</li>
+      <li>New development: open land in 2019-2020 that became built and stayed built (patches &ge; 0.5 ha).
+        Earthworks: robust year-to-year spectral change on open land after radiometric normalisation
+        (median + 5 MAD), patches &ge; 1 ha. Greenery: annual-median NDVI &ge; 0.25.</li>
       <li>At 10 m, single buildings, small sites and construction waste are below the sensor's reach; those use cases
         need sub-metre imagery and the high-resolution U-Net in this repo.</li>
     </ul>
