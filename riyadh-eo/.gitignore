@@ -1,0 +1,6 @@
+# the repo root ignores data/ and *.jpg; the viewer's small web-ready layers are the exception
+!web/data/
+!web/data/**
+!*.jpg
+work/
+outputs/

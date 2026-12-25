@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riyadh GeoAI · City-scale Earth Observation</title>
+<meta name="description" content="Sentinel-2 + deep learning pipeline mapping built-up growth, greenery and construction activity across Riyadh, 2019-2026.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<aside id="panel">
+  <header>
+    <div class="kicker">GeoAI · Earth Observation</div>
+    <h1>Riyadh, from space</h1>
+    <p class="lede">Eight years of Sentinel-2 imagery, a U-Net land-cover model and open map data, turned into
+      city-wide indicators of growth, greenery and construction activity.</p>
+  </header>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section>
+    <h2>Year</h2>
+    <div class="year-row">
+      <input type="range" id="year" min="0" max="0" step="1" value="0">
+      <span id="yearLabel" class="year-label"></span>
+    </div>
+    <label class="switch"><input type="checkbox" id="compare"> Compare two years (swipe)</label>
+    <div id="compareRow" class="compare-row hidden">
+      <select id="yearA"></select><span>vs</span><select id="yearB"></select>
+    </div>
+  </section>
+
+  <section>
+    <h2>Layers</h2>
+    <label class="chk"><input type="checkbox" data-layer="imagery" checked> Sentinel-2 true colour</label>
+    <label class="chk"><input type="checkbox" data-layer="landcover"> Land cover (model)
+      <span class="legend"><i style="background:#ef5350"></i>built <i style="background:#43a047"></i>vegetation <i style="background:#1e88e5"></i>water</span></label>
+    <label class="chk"><input type="checkbox" data-layer="newdev" checked> New development since 2021
+      <span class="legend ramp" id="newdevRamp"></span></label>
+    <label class="chk"><input type="checkbox" data-layer="earthworks"> Earthworks / construction activity</label>
+    <label class="chk"><input type="checkbox" data-layer="osm"> OSM construction sites (reference)</label>
+    <label class="chk"><input type="checkbox" data-layer="districts"> Districts
+      <select id="metric"></select></label>
+  </section>
+
+  <section>
+    <h2>City trend</h2>
+    <canvas id="trend" height="170"></canvas>
+  </section>
+
+  <section id="districtCard" class="card hidden"></section>
+
+  <section>
+    <h2>Model</h2>
+    <div id="model" class="model"></div>
+  </section>
+
+  <section class="about">
+    <h2>Method &amp; limits</h2>
+    <ul>
+      <li>Annual cloud-masked median of the least-cloudy Sentinel-2 L2A date of each month (10 m), processing-baseline harmonised.</li>
+      <li>U-Net (ResNet-34) on 6 bands + 4 indices, trained on Esri 10 m land cover 2019-2021, validated on 2022,
+        tested on 2023 over held-out 2.56 km blocks. Scores are agreement with Esri, not field truth.</li>
+      <li>New development: open land in 2019-2020 that became built and stayed built. Earthworks: robust
+        year-to-year spectral change on non-vegetated land (MAD threshold), patches &ge; 0.5 ha.</li>
+      <li>At 10 m, single buildings, small sites and construction waste are below the sensor's reach; those use cases
+        need sub-metre imagery and the high-resolution U-Net in this repo.</li>
+    </ul>
+    <p class="links"><a id="repo" href="https://github.com/MuhammadGamall/GeoAI-building-footprints/tree/main/riyadh-eo" target="_blank" rel="noopener">Code on GitHub</a>
+      · <a href="../" >Portfolio</a></p>
+    <p class="attr">Contains modified Copernicus Sentinel data (2019-2026) via Microsoft Planetary Computer ·
+      Esri/Impact Observatory land cover (CC BY 4.0) · Overture Maps · © OpenStreetMap contributors (ODbL).</p>
+    <p class="attr">Built by <a href="../">Mohamed Gamal</a>, GIS &amp; GeoBIM Solutions Manager. Code developed with AI assistance.</p>
+  </section>
+</aside>
+
+<main id="mapwrap">
+  <div id="map" class="map"></div>
+  <div id="mapB" class="map hidden"></div>
+  <div id="swipe" class="hidden"><div class="handle"></div></div>
+  <div id="tags" class="tags hidden"><span id="tagA"></span><span id="tagB"></span></div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+<script src="app.js?v=2"></script>
+</body>
+</html>
+
