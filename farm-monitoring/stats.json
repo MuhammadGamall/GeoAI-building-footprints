@@ -1,0 +1,14 @@
+{
+ "2019": {
+  "irrigated_km2": 69.4,
+  "pivots": 110,
+  "pivot_km2": 23.5,
+  "aoi_km2": 1221.9
+ },
+ "2026": {
+  "irrigated_km2": 82.6,
+  "pivots": 114,
+  "pivot_km2": 22.2,
+  "aoi_km2": 1221.9
+ }
+}

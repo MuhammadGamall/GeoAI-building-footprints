@@ -105,3 +105,7 @@ S. Ji, S. Wei and M. Lu, "Fully Convolutional Networks for Multisource Building 
 ## Very high resolution example (Maxar Open Data)
 
 Building polygons from satellite imagery of St. Petersburg (Florida) and Marrakech: see [maxar-buildings](maxar-buildings/README.md).
+
+## Farm monitoring (Sentinel-2)
+
+Irrigated land and centre pivots around Al-Kharj, 2019 and 2026: see [farm-monitoring](farm-monitoring/README.md).
