@@ -1,0 +1,74 @@
+{
+ "marrakech_0": {
+  "iou": 0.256,
+  "f1": 0.407,
+  "precision": 0.743,
+  "recall": 0.281,
+  "raw_iou": 0.261,
+  "buildings": 77,
+  "dropped": 0
+ },
+ "marrakech_1": {
+  "iou": 0.53,
+  "f1": 0.693,
+  "precision": 0.642,
+  "recall": 0.754,
+  "raw_iou": 0.535,
+  "buildings": 54,
+  "dropped": 0
+ },
+ "marrakech_2": {
+  "iou": 0.435,
+  "f1": 0.606,
+  "precision": 0.51,
+  "recall": 0.747,
+  "raw_iou": 0.433,
+  "buildings": 74,
+  "dropped": 0
+ },
+ "marrakech_3": {
+  "iou": 0.385,
+  "f1": 0.556,
+  "precision": 0.471,
+  "recall": 0.678,
+  "raw_iou": 0.386,
+  "buildings": 75,
+  "dropped": 0
+ },
+ "stpete_0": {
+  "iou": 0.635,
+  "f1": 0.777,
+  "precision": 0.771,
+  "recall": 0.783,
+  "raw_iou": 0.647,
+  "buildings": 296,
+  "dropped": 7
+ },
+ "stpete_1": {
+  "iou": 0.668,
+  "f1": 0.801,
+  "precision": 0.762,
+  "recall": 0.844,
+  "raw_iou": 0.67,
+  "buildings": 200,
+  "dropped": 2
+ },
+ "stpete_2": {
+  "iou": 0.643,
+  "f1": 0.783,
+  "precision": 0.781,
+  "recall": 0.784,
+  "raw_iou": 0.65,
+  "buildings": 308,
+  "dropped": 2
+ },
+ "stpete_3": {
+  "iou": 0.605,
+  "f1": 0.754,
+  "precision": 0.78,
+  "recall": 0.73,
+  "raw_iou": 0.623,
+  "buildings": 304,
+  "dropped": 14
+ }
+}

@@ -101,3 +101,7 @@ The models were trained and tested on imagery from a single city (Christchurch, 
 ## Citation
 
 S. Ji, S. Wei and M. Lu, "Fully Convolutional Networks for Multisource Building Extraction From an Open Aerial and Satellite Imagery Data Set", IEEE Transactions on Geoscience and Remote Sensing, 2018. https://doi.org/10.1109/TGRS.2018.2858817
+
+## Very high resolution example (Maxar Open Data)
+
+Building polygons from satellite imagery of St. Petersburg (Florida) and Marrakech: see [maxar-buildings](maxar-buildings/README.md).

@@ -1,0 +1,582 @@
+[
+ {
+  "city": "Altadena CA",
+  "date": "2025-01-10",
+  "offnadir": 7.5,
+  "cloud": 0,
+  "gsd": 0.42,
+  "lat": 34.19,
+  "lon": -118.13,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/WildFires-LosAngeles-Jan-2025/ard/11/031311103033/2025-01-10/1050010040277300-visual.tif"
+ },
+ {
+  "city": "Altadena CA",
+  "date": "2025-01-14",
+  "offnadir": 9.4,
+  "cloud": 0,
+  "gsd": 0.32,
+  "lat": 34.19,
+  "lon": -118.13,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/WildFires-LosAngeles-Jan-2025/ard/11/031311103033/2025-01-14/10400100A07CE400-visual.tif"
+ },
+ {
+  "city": "Altadena CA",
+  "date": "2025-01-14",
+  "offnadir": 20.4,
+  "cloud": 0,
+  "gsd": 0.52,
+  "lat": 34.19,
+  "lon": -118.13,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/WildFires-LosAngeles-Jan-2025/ard/11/031311103033/2025-01-14/103001010C360000-visual.tif"
+ },
+ {
+  "city": "Altadena CA",
+  "date": "2025-01-15",
+  "offnadir": 23.5,
+  "cloud": 0,
+  "gsd": 0.36,
+  "lat": 34.19,
+  "lon": -118.13,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/WildFires-LosAngeles-Jan-2025/ard/11/031311103033/2025-01-15/10400100A26E9900-visual.tif"
+ },
+ {
+  "city": "Altadena CA",
+  "date": "2025-01-01",
+  "offnadir": 23.8,
+  "cloud": 0,
+  "gsd": 0.36,
+  "lat": 34.19,
+  "lon": -118.13,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/WildFires-LosAngeles-Jan-2025/ard/11/031311103033/2025-01-01/10400100A17E8600-visual.tif"
+ },
+ {
+  "city": "Altadena CA",
+  "date": "2025-01-18",
+  "offnadir": 27.0,
+  "cloud": 0,
+  "gsd": 0.5,
+  "lat": 34.19,
+  "lon": -118.13,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/WildFires-LosAngeles-Jan-2025/ard/11/031311103033/2025-01-18/10500100404AD000-visual.tif"
+ },
+ {
+  "city": "Altadena CA",
+  "date": "2025-01-19",
+  "offnadir": 28.3,
+  "cloud": 7,
+  "gsd": 0.59,
+  "lat": 34.19,
+  "lon": -118.13,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/WildFires-LosAngeles-Jan-2025/ard/11/031311103033/2025-01-19/103001010C487900-visual.tif"
+ },
+ {
+  "city": "Derna",
+  "date": "2023-09-13",
+  "offnadir": 6.0,
+  "cloud": 2,
+  "gsd": 0.42,
+  "lat": 32.765,
+  "lon": 22.64,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Libya-Floods-Sept-2023/ard/34/120200213130/2023-09-13/10500100363D0900-visual.tif"
+ },
+ {
+  "city": "Derna",
+  "date": "2023-07-01",
+  "offnadir": 21.5,
+  "cloud": 0,
+  "gsd": 0.46,
+  "lat": 32.765,
+  "lon": 22.64,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Libya-Floods-Sept-2023/ard/34/120200213130/2023-07-01/105005005ADE7C00-visual.tif"
+ },
+ {
+  "city": "Faenza Italy",
+  "date": "2023-04-06",
+  "offnadir": 17.8,
+  "cloud": 0,
+  "gsd": 0.44,
+  "lat": 44.29,
+  "lon": 11.88,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Emilia-Romagna-Italy-flooding-may23/ard/32/120000303121/2023-04-06/1050010032B2A600-visual.tif"
+ },
+ {
+  "city": "Faenza Italy",
+  "date": "2023-04-06",
+  "offnadir": 18.2,
+  "cloud": 0,
+  "gsd": 0.45,
+  "lat": 44.29,
+  "lon": 11.88,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Emilia-Romagna-Italy-flooding-may23/ard/32/120000303130/2023-04-06/1050010032B2A600-visual.tif"
+ },
+ {
+  "city": "Faenza Italy",
+  "date": "2023-05-23",
+  "offnadir": 34.6,
+  "cloud": 0,
+  "gsd": 0.59,
+  "lat": 44.29,
+  "lon": 11.88,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Emilia-Romagna-Italy-flooding-may23/ard/32/120000303130/2023-05-23/1050010033C95B00-visual.tif"
+ },
+ {
+  "city": "Fort Myers FL",
+  "date": "2022-09-30",
+  "offnadir": 26.4,
+  "cloud": 0,
+  "gsd": 0.57,
+  "lat": 26.62,
+  "lon": -81.87,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Hurricane-Ian-9-26-2022/ard/17/031331321132/2022-09-30/10300100DB06A700-visual.tif"
+ },
+ {
+  "city": "Fort Myers FL",
+  "date": "2022-10-03",
+  "offnadir": 34.3,
+  "cloud": 0,
+  "gsd": 0.67,
+  "lat": 26.62,
+  "lon": -81.87,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Hurricane-Ian-9-26-2022/ard/17/031331321132/2022-10-03/10300100DA570A00-visual.tif"
+ },
+ {
+  "city": "Fort Myers FL",
+  "date": "2022-09-30",
+  "offnadir": 34.3,
+  "cloud": 0,
+  "gsd": 0.67,
+  "lat": 26.62,
+  "lon": -81.87,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Hurricane-Ian-9-26-2022/ard/17/031331321132/2022-09-30/10300100DA63D300-visual.tif"
+ },
+ {
+  "city": "Fort Myers FL",
+  "date": "2021-05-07",
+  "offnadir": 40.4,
+  "cloud": 0,
+  "gsd": 0.82,
+  "lat": 26.62,
+  "lon": -81.87,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Hurricane-Ian-9-26-2022/ard/17/031331321132/2021-05-07/10200100B01E7400-visual.tif"
+ },
+ {
+  "city": "Kerrville TX",
+  "date": "2025-07-09",
+  "offnadir": 24.2,
+  "cloud": 23,
+  "gsd": 0.48,
+  "lat": 30.05,
+  "lon": -99.14,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Texas-Flooding-July-2025/ard/14/031313311323/2025-07-09/1050010043672D00-visual.tif"
+ },
+ {
+  "city": "Kerrville TX",
+  "date": "2025-07-09",
+  "offnadir": 33.5,
+  "cloud": 24,
+  "gsd": 0.65,
+  "lat": 30.05,
+  "lon": -99.14,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Texas-Flooding-July-2025/ard/14/031313311323/2025-07-09/10300101175C9900-visual.tif"
+ },
+ {
+  "city": "Mandalay",
+  "date": "2025-04-03",
+  "offnadir": 12.6,
+  "cloud": 0,
+  "gsd": 0.48,
+  "lat": 21.96,
+  "lon": 96.09,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Earthquake-Myanmar-March-2025/ard/47/033111022013/2025-04-03/1030010110B24A00-visual.tif"
+ },
+ {
+  "city": "Mandalay",
+  "date": "2025-03-31",
+  "offnadir": 14.6,
+  "cloud": 0,
+  "gsd": 0.49,
+  "lat": 21.96,
+  "lon": 96.09,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Earthquake-Myanmar-March-2025/ard/47/033111022013/2025-03-31/10300101108FC600-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2023-03-28",
+  "offnadir": 7.3,
+  "cloud": 0,
+  "gsd": 0.31,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2023-03-28/1040010084646C00-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2022-07-31",
+  "offnadir": 7.4,
+  "cloud": 0,
+  "gsd": 0.31,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2022-07-31/1040050046DBE400-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2019-07-21",
+  "offnadir": 8.8,
+  "cloud": 0,
+  "gsd": 0.31,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2019-07-21/104001004D86FB00-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2021-01-27",
+  "offnadir": 9.6,
+  "cloud": 0,
+  "gsd": 0.48,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2021-01-27/10300100B33D1000-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2023-02-06",
+  "offnadir": 13.1,
+  "cloud": 0,
+  "gsd": 0.43,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2023-02-06/1050010031762F00-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2022-10-08",
+  "offnadir": 13.3,
+  "cloud": 0,
+  "gsd": 0.32,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2022-10-08/104005004ADBF200-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2023-08-28",
+  "offnadir": 14.8,
+  "cloud": 0,
+  "gsd": 0.49,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2023-08-28/10300100EB8B4500-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2021-05-02",
+  "offnadir": 14.9,
+  "cloud": 0,
+  "gsd": 0.33,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2021-05-02/104001006975B600-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2021-02-23",
+  "offnadir": 15.9,
+  "cloud": 0,
+  "gsd": 0.5,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2021-02-23/10300100B53F9800-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2022-11-05",
+  "offnadir": 21.6,
+  "cloud": 0,
+  "gsd": 0.46,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2022-11-05/105001002FC38300-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2023-09-10",
+  "offnadir": 23.2,
+  "cloud": 0,
+  "gsd": 0.36,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2023-09-10/1040050057DC8500-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2023-04-28",
+  "offnadir": 23.8,
+  "cloud": 0,
+  "gsd": 0.36,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2023-04-28/10400100846B5A00-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2023-08-06",
+  "offnadir": 25.1,
+  "cloud": 0,
+  "gsd": 0.56,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2023-08-06/10300100EBC1A000-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2019-02-27",
+  "offnadir": 28.6,
+  "cloud": 0,
+  "gsd": 0.39,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2019-02-27/1040010049981000-visual.tif"
+ },
+ {
+  "city": "Marrakech",
+  "date": "2021-10-07",
+  "offnadir": 28.9,
+  "cloud": 0,
+  "gsd": 0.39,
+  "lat": 31.64,
+  "lon": -8.01,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Morocco-Earthquake-Sept-2023/ard/29/120202010032/2021-10-07/1040050039DC5C00-visual.tif"
+ },
+ {
+  "city": "Porto Alegre",
+  "date": "2024-05-07",
+  "offnadir": 17.9,
+  "cloud": 0,
+  "gsd": 0.52,
+  "lat": -30.02,
+  "lon": -51.2,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Brazil-Flooding-May24/ard/22/213131133100/2024-05-07/10300100FACC3E00-visual.tif"
+ },
+ {
+  "city": "Porto Alegre",
+  "date": "2024-02-02",
+  "offnadir": 21.5,
+  "cloud": 0,
+  "gsd": 0.53,
+  "lat": -30.02,
+  "lon": -51.2,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Brazil-Flooding-May24/ard/22/213131133100/2024-02-02/10300100F6524600-visual.tif"
+ },
+ {
+  "city": "Porto Alegre",
+  "date": "2024-05-09",
+  "offnadir": 42.4,
+  "cloud": 16,
+  "gsd": 0.74,
+  "lat": -30.02,
+  "lon": -51.2,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Brazil-Flooding-May24/ard/22/213131133100/2024-05-09/105001003ACFED00-visual.tif"
+ },
+ {
+  "city": "St Petersburg FL",
+  "date": "2024-10-10",
+  "offnadir": 22.1,
+  "cloud": 3,
+  "gsd": 0.35,
+  "lat": 27.79,
+  "lon": -82.66,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/HurricaneMilton-Oct24/ard/17/031331033113/2024-10-10/104001009C4AC400-visual.tif"
+ },
+ {
+  "city": "St Petersburg FL",
+  "date": "2024-10-10",
+  "offnadir": 22.4,
+  "cloud": 0,
+  "gsd": 0.35,
+  "lat": 27.79,
+  "lon": -82.66,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/HurricaneMilton-Oct24/ard/17/031331033111/2024-10-10/104001009C4AC400-visual.tif"
+ },
+ {
+  "city": "St Petersburg FL",
+  "date": "2024-02-02",
+  "offnadir": 24.5,
+  "cloud": 0,
+  "gsd": 0.55,
+  "lat": 27.79,
+  "lon": -82.66,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/HurricaneMilton-Oct24/ard/17/031331033111/2024-02-02/10300100F58F2200-visual.tif"
+ },
+ {
+  "city": "St Petersburg FL",
+  "date": "2024-02-02",
+  "offnadir": 24.5,
+  "cloud": 12,
+  "gsd": 0.55,
+  "lat": 27.79,
+  "lon": -82.66,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/HurricaneMilton-Oct24/ard/17/031331033113/2024-02-02/10300100F58F2200-visual.tif"
+ },
+ {
+  "city": "St Petersburg FL",
+  "date": "2024-06-03",
+  "offnadir": 26.6,
+  "cloud": 0,
+  "gsd": 0.37,
+  "lat": 27.79,
+  "lon": -82.66,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/HurricaneMilton-Oct24/ard/17/031331033111/2024-06-03/1040010097D1F500-visual.tif"
+ },
+ {
+  "city": "St Petersburg FL",
+  "date": "2024-06-03",
+  "offnadir": 26.6,
+  "cloud": 0,
+  "gsd": 0.38,
+  "lat": 27.79,
+  "lon": -82.66,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/HurricaneMilton-Oct24/ard/17/031331033113/2024-06-03/1040010097D1F500-visual.tif"
+ },
+ {
+  "city": "St Petersburg FL",
+  "date": "2024-10-10",
+  "offnadir": 32.5,
+  "cloud": 32,
+  "gsd": 0.64,
+  "lat": 27.79,
+  "lon": -82.66,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/HurricaneMilton-Oct24/ard/17/031331033113/2024-10-10/1030010106B32D00-visual.tif"
+ },
+ {
+  "city": "St Petersburg FL",
+  "date": "2024-10-10",
+  "offnadir": 32.7,
+  "cloud": 77,
+  "gsd": 0.64,
+  "lat": 27.79,
+  "lon": -82.66,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/HurricaneMilton-Oct24/ard/17/031331033111/2024-10-10/1030010106B32D00-visual.tif"
+ },
+ {
+  "city": "St Petersburg FL",
+  "date": "2024-10-10",
+  "offnadir": 41.0,
+  "cloud": 1,
+  "gsd": 0.7,
+  "lat": 27.79,
+  "lon": -82.66,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/HurricaneMilton-Oct24/ard/17/031331033113/2024-10-10/105001003E362500-visual.tif"
+ },
+ {
+  "city": "St Petersburg FL",
+  "date": "2024-10-10",
+  "offnadir": 41.3,
+  "cloud": 2,
+  "gsd": 0.71,
+  "lat": 27.79,
+  "lon": -82.66,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/HurricaneMilton-Oct24/ard/17/031331033111/2024-10-10/105001003E362500-visual.tif"
+ },
+ {
+  "city": "Superior CO",
+  "date": "2021-12-30",
+  "offnadir": 17.4,
+  "cloud": 48,
+  "gsd": 0.54,
+  "lat": 39.95,
+  "lon": -105.16,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Marshall-Fire-21-Update/ard/13/031131113123/2021-12-30/10200100BCB1A500-visual.tif"
+ },
+ {
+  "city": "Valencia Spain",
+  "date": "2024-11-02",
+  "offnadir": 6.9,
+  "cloud": 8,
+  "gsd": 0.47,
+  "lat": 39.425,
+  "lon": -0.415,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Floods-Spain-Oct24/ard/30/120020121320/2024-11-02/1030010107742A00-visual.tif"
+ },
+ {
+  "city": "Valencia Spain",
+  "date": "2024-11-05",
+  "offnadir": 18.4,
+  "cloud": 0,
+  "gsd": 0.51,
+  "lat": 39.425,
+  "lon": -0.415,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Floods-Spain-Oct24/ard/30/120020121320/2024-11-05/103001010890C000-visual.tif"
+ },
+ {
+  "city": "Valencia Spain",
+  "date": "2024-11-09",
+  "offnadir": 20.9,
+  "cloud": 0,
+  "gsd": 0.46,
+  "lat": 39.425,
+  "lon": -0.415,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Floods-Spain-Oct24/ard/30/120020121320/2024-11-09/105001003ECB4800-visual.tif"
+ },
+ {
+  "city": "Valencia Spain",
+  "date": "2024-11-10",
+  "offnadir": 21.6,
+  "cloud": 0,
+  "gsd": 0.53,
+  "lat": 39.425,
+  "lon": -0.415,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Floods-Spain-Oct24/ard/30/120020121320/2024-11-10/1030010108767300-visual.tif"
+ },
+ {
+  "city": "Valencia Spain",
+  "date": "2024-10-26",
+  "offnadir": 23.2,
+  "cloud": 0,
+  "gsd": 0.47,
+  "lat": 39.425,
+  "lon": -0.415,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Floods-Spain-Oct24/ard/30/120020121320/2024-10-26/105001003E84F500-visual.tif"
+ },
+ {
+  "city": "Valencia Spain",
+  "date": "2024-10-31",
+  "offnadir": 40.8,
+  "cloud": 0,
+  "gsd": 0.8,
+  "lat": 39.425,
+  "lon": -0.415,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Floods-Spain-Oct24/ard/30/120020121320/2024-10-31/10300101074E6F00-visual.tif"
+ },
+ {
+  "city": "Valencia Spain",
+  "date": "2024-10-31",
+  "offnadir": 42.4,
+  "cloud": 0,
+  "gsd": 0.73,
+  "lat": 39.425,
+  "lon": -0.415,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Floods-Spain-Oct24/ard/30/120020121320/2024-10-31/1050050090DE8700-visual.tif"
+ },
+ {
+  "city": "Wajima Japan",
+  "date": "2024-01-02",
+  "offnadir": 20.9,
+  "cloud": 0,
+  "gsd": 0.53,
+  "lat": 37.39,
+  "lon": 136.9,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Japan-Earthquake-Jan-2024/ard/53/120022100023/2024-01-02/10300100F316CD00-visual.tif"
+ },
+ {
+  "city": "Wajima Japan",
+  "date": "2024-01-02",
+  "offnadir": 21.1,
+  "cloud": 0,
+  "gsd": 0.53,
+  "lat": 37.39,
+  "lon": 136.9,
+  "visual": "https://maxar-opendata.s3.amazonaws.com/events/Japan-Earthquake-Jan-2024/ard/53/120022100201/2024-01-02/10300100F316CD00-visual.tif"
+ }
+]
