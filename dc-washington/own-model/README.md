@@ -37,6 +37,29 @@ Two fixed 180 m windows (not chosen by score). Weak points of the own model: it 
 
 Imagery and building outlines: Toitu Te Whenua Land Information New Zealand, CC BY 4.0.
 
+## Version 2: more varied training data
+Added 477 training and 48 validation tiles from the Netherlands (PDOK aerial imagery, CC BY 4.0; BAG building footprints, CC0), chosen around ports, industry, logistics, city centres and suburbs. Tiles with a roof above 2,000 m2 are sampled 2.5 times more often and random downscaling gives the network more context. Fine-tuned from version 1 for 30 epochs at threshold 0.6.
+
+| Unseen city (Christchurch) | Esri pretrained | Version 1 | Version 2 |
+|---|---|---|---|
+| Object F1, IoU >= 0.5 | 0.580 | 0.661 | 0.698 |
+| Object precision / recall | 0.50 / 0.70 | 0.70 / 0.63 | 0.73 / 0.67 |
+| Object F1, IoU >= 0.75 | 0.342 | 0.415 | 0.445 |
+| Pixel F1 | 0.796 | 0.864 | 0.876 |
+
+| DC test area (American University Park) | Esri pretrained | Version 1 | Version 2 |
+|---|---|---|---|
+| Object F1, IoU >= 0.5 | 0.771 | 0.809 | 0.813 |
+| Object F1, IoU >= 0.75 | 0.449 | 0.621 | 0.593 |
+| Pixel F1 | 0.822 | 0.873 | 0.865 |
+
+![version 2](compare_v2.jpg)
+
+Read with care:
+- On its home area version 2 is slightly less precise than version 1 at strict overlap (F1 at 0.75 and pixel F1 went down).
+- The weaknesses to fix were identified by looking at Christchurch results, so that test is no longer fully blind for version 2. No Christchurch or New Zealand data was used in training.
+- Very large roofs are still not solved: the biggest roof in the example is still broken apart.
+
 ## Vehicles (Esri Car_USA, not validated)
 4,071 detections across four 640 x 640 m areas, after removing detections on water.
 
