@@ -1,4 +1,4 @@
-# Own building footprint model (Washington, DC)
+# BUNYAN: own building footprint model
 
 U-Net with an EfficientNet-B5 encoder (ImageNet initialisation), two outputs (building, edge).
 Trained on 1,158 tiles (1024 px at 0.15 m) of the 2023 DC orthophoto, labelled with DC Planimetrics footprints; 105 validation tiles. 60 epochs on an RTX 4070 Laptop GPU.
@@ -59,6 +59,35 @@ Read with care:
 - On its home area version 2 is slightly less precise than version 1 at strict overlap (F1 at 0.75 and pixel F1 went down).
 - The weaknesses to fix were identified by looking at Christchurch results, so that test is no longer fully blind for version 2. No Christchurch or New Zealand data was used in training.
 - Very large roofs are still not solved: the biggest roof in the example is still broken apart.
+
+## BUNYAN (version 3)
+BUNYAN ("structure" in Arabic) is the name of this model from version 3. It adds 504 training and 58 validation tiles from France (IGN BD ORTHO imagery and BD TOPO buildings, Licence Ouverte 2.0), uses 2,144 training tiles in total, stronger colour, blur and scale augmentation, and keeps an exponential moving average of the weights. 36 epochs, fine-tuned from version 2. Inference settings were chosen on validation tiles only (single scale, threshold 0.6; multi-scale merging did not help).
+
+### Blind test: Wellington, New Zealand (Newtown)
+1.2 x 1.44 km, 2021 orthophoto at 0.15 m, 2,359 LINZ building outlines captured from the same survey. The city was not used for training or for any choice, and no model was run on it until training had finished. Same regularization for all.
+
+| Metric | Esri pretrained (USA) | Version 1 | Version 2 | BUNYAN |
+|---|---|---|---|---|
+| Pixel F1 | 0.851 | 0.633 | 0.577 | 0.905 |
+| Object F1, IoU >= 0.5 | 0.808 | 0.391 | 0.355 | 0.781 |
+| Object precision / recall | 0.81 / 0.81 | 0.64 / 0.28 | 0.63 / 0.25 | 0.84 / 0.73 |
+| Object F1, IoU >= 0.75 | 0.642 | 0.236 | 0.202 | 0.643 |
+
+![BUNYAN on Wellington](bunyan_wellington.jpg)
+
+Two fixed windows (not chosen by score): reference, Esri, version 2, BUNYAN.
+
+### Earlier test areas with BUNYAN
+| Metric | Christchurch: Esri / v2 / BUNYAN | DC: Esri / v2 / BUNYAN |
+|---|---|---|
+| Object F1, IoU >= 0.5 | 0.580 / 0.698 / 0.711 | 0.771 / 0.813 / 0.814 |
+| Object F1, IoU >= 0.75 | 0.342 / 0.445 / 0.478 | 0.449 / 0.593 / 0.585 |
+| Pixel F1 | 0.796 / 0.876 / 0.877 | 0.822 / 0.865 / 0.867 |
+
+What this shows and does not show:
+- On the blind city BUNYAN covers building area better than the Esri model (pixel F1) and is level at strict overlap, but the Esri model still finds more individual buildings (object F1 at 0.5, recall 0.81 against 0.73).
+- Versions 1 and 2 failed on Wellington, missing many pale roofs. The earlier tests had not revealed this.
+- The Esri model is used here as published, without fine-tuning. Three test areas in two countries are not a general benchmark.
 
 ## Vehicles (Esri Car_USA, not validated)
 4,071 detections across four 640 x 640 m areas, after removing detections on water.
