@@ -89,6 +89,35 @@ What this shows and does not show:
 - Versions 1 and 2 failed on Wellington, missing many pale roofs. The earlier tests had not revealed this.
 - The Esri model is used here as published, without fine-tuning. Three test areas in two countries are not a general benchmark.
 
+## Two more locked blind cities: Hamilton and Dunedin, New Zealand
+Cities, weights (SHA-256), and inference settings were written to `blind2_lock.json` before any imagery or reference was fetched. Instance separation was first tuned on validation tiles only (edge threshold 0.1). Each area is 1.2 x 1.44 km, scored against LINZ outlines captured from the same survey (Hamilton 2020-2021, Dunedin 2018-2019), resampled to 0.15 m. Same regularization for both models.
+
+| Metric | Hamilton: Esri / BUNYAN | Dunedin: Esri / BUNYAN |
+|---|---|---|
+| Pixel F1 | 0.856 / 0.919 | 0.881 / 0.940 |
+| Object F1, IoU >= 0.5 | 0.820 / 0.872 | 0.795 / 0.809 |
+| Object precision, IoU >= 0.5 | 0.747 / 0.838 | 0.800 / 0.860 |
+| Object recall, IoU >= 0.5 | 0.910 / 0.908 | 0.791 / 0.765 |
+| Object F1, IoU >= 0.75 | 0.695 / 0.762 | 0.628 / 0.708 |
+
+![Dunedin](blind2_dunedin.jpg)
+
+![Hamilton](blind2_hamilton.jpg)
+
+Read with care:
+- In Dunedin the Esri model still finds more individual buildings (higher recall).
+- The previous edge threshold (0.5), recorded as the secondary setting, scored higher than the new one in Hamilton (object F1 0.899) and lower in Dunedin (0.792).
+- The Esri model is a general USA model, used as published without fine-tuning, outside its home country. Both cities are in New Zealand. This is not a general benchmark.
+
+## BUNYAN Land (first version): 8-class land cover
+Trained on IGN FLAIR 0.2 m imagery (Licence Ouverte 2.0). Held-out test on two French departments not used for any choice (2,500 patches): mean IoU 0.584, overall accuracy 0.780.
+
+| Water | Building | Trees | Paved | Farmland | Grass | Bare land | Greenhouse |
+|---|---|---|---|---|---|---|---|
+| 0.82 | 0.77 | 0.70 | 0.67 | 0.62 | 0.54 | 0.53 | 0.04 |
+
+Greenhouse detection is not usable yet. The model has not been tested in desert cities and has not been compared with another land cover model.
+
 ## Vehicles (Esri Car_USA, not validated)
 4,071 detections across four 640 x 640 m areas, after removing detections on water.
 

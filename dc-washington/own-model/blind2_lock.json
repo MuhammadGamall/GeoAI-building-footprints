@@ -1,0 +1,37 @@
+{
+ "time": "2026-12-27 17:18:31",
+ "cities": {
+  "hamilton": [
+   [
+    1801480,
+    5814390,
+    1802680,
+    5815830
+   ],
+   "waikato/hamilton_2020-2021_0.05m"
+  ],
+  "dunedin": [
+   [
+    1405690,
+    4913640,
+    1406890,
+    4915080
+   ],
+   "otago/dunedin_2018-2019_0.1m"
+  ]
+ },
+ "weights": "D:\\geoai\\bank\\model3\\best.pt",
+ "weights_sha256": "ed6cf9f95711fdb47742a0f6c2cee8e67b2009112cdb053f45ba0e1a6d8d31d9",
+ "primary": {
+  "scale": "1x",
+  "thr": 0.6,
+  "edge": 0.1,
+  "grow": 8
+ },
+ "secondary": {
+  "edge": 0.5
+ },
+ "res": 0.15,
+ "regularize": "RIGHT_ANGLES_AND_DIAGONALS 0.8",
+ "esri": "BuildingFootprint_USA padding 128 threshold 0.5"
+}

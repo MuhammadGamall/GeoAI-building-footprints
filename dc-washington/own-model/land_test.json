@@ -1,0 +1,15 @@
+{
+ "test_patches": 2500,
+ "miou": 0.5843710849083847,
+ "overall_accuracy": 0.7802874413534264,
+ "iou": {
+  "building": 0.7687,
+  "paved": 0.6682,
+  "bare_land": 0.5269,
+  "water": 0.8207,
+  "trees": 0.6964,
+  "grass": 0.5385,
+  "farmland": 0.6201,
+  "greenhouse": 0.0354
+ }
+}
